@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin — Loja Roxa & Azul</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-body">
+<header class="topbar">
+  <div class="brand">Admin <span class="accent">— RoxaAzul</span></div>
+  <div class="admin-actions">
+    <button id="logoutBtn">Sair</button>
+  </div>
+</header>
+
+<main class="admin-main" id="adminMain">
+  <div id="loginBox" class="card">
+    <h2>Entrar no Painel</h2>
+    <label>Usuário</label>
+    <input id="user" value="admin" />
+    <label>Senha</label>
+    <input id="pass" type="password" value="senha123"/>
+    <button id="loginBtn">Entrar</button>
+    <small>Credenciais demo: admin / senha123</small>
+  </div>
+
+  <div id="panel" style="display:none;">
+    <section class="card">
+      <h3>Produtos</h3>
+      <div id="productList"></div>
+      <button id="newProductBtn">Novo produto</button>
+    </section>
+
+    <section class="card">
+      <h3>Formas de pagamento (edite e carregue QR / imagem)</h3>
+      <div id="payments"></div>
+      <button id="addPaymentBtn">Adicionar forma</button>
+    </section>
+
+    <section class="card">
+      <h3>Histórico de Pedidos</h3>
+      <div id="orders"></div>
+    </section>
+  </div>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>

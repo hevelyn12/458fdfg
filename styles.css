@@ -1,0 +1,32 @@
+
+:root{
+  --bg:#0f0b16;
+  --panel:#1b1430;
+  --accent1:#6a3bd6;
+  --accent2:#2f7bff;
+  --muted:#cfc8e6;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#11091a);color:var(--muted);min-height:100vh;}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;background:transparent;}
+.brand{font-weight:700;font-size:20px;}
+.brand .accent{background:linear-gradient(90deg,var(--accent1),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.nav a{margin-left:18px;color:var(--muted);text-decoration:none;}
+.hero{padding:60px 28px;text-align:center;}
+.hero h1{font-size:36px;margin:10px 0;color:white;}
+.cta{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;text-decoration:none;font-weight:600;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;padding:28px;}
+.card{background:var(--panel);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.5);}
+.product{padding:12px;border-radius:8px;background:var(--glass);display:flex;flex-direction:column;gap:10px;}
+.product img{width:100%;height:180px;object-fit:cover;border-radius:8px;}
+.info{padding:28px;}
+.footer{padding:28px;text-align:center;color:#9b92b1;}
+.whatsapp{margin-top:16px;display:flex;gap:12px;align-items:center;}
+.wa-link{color:var(--accent2);text-decoration:none;font-weight:600;}
+.admin-main{padding:28px;}
+.admin-body .topbar{background:transparent;padding:10px 28px;}
+.admin-actions button{background:#eee;border:none;padding:8px 12px;border-radius:8px;}
+.admin-main .card{margin-bottom:18px;}
+.admin-main input, .admin-main textarea{width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);}
+button{cursor:pointer}
